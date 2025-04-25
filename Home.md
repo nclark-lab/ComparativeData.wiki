@@ -8,6 +8,8 @@
 
 [Mammal Proteins from 120 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/Eo-z6ldVtxZFi_38q7o1AIQBb-JwPA3Z_cNIxjD31yyr3A?e=WiGjru)
 * From 120 whole-genome alignments, [Hecker and Hiller GigaScience 2020](https://doi.org/10.1093/gigascience/giz159)
+* We made these by fishing out protein-coding exons based on human coordinates and enforcing human reading frame
+* They are not the protein-coding alignments provided by the Hiller lab
 
 [Mammal Proteins from 241 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/Eo-z6ldVtxZFi_38q7o1AIQBb-JwPA3Z_cNIxjD31yyr3A?e=WiGjru)
 * From Zoonomia initial release
