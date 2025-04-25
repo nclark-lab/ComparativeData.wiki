@@ -2,9 +2,21 @@
 
 ***
 ## ____Protein Coding Genes____
+[Mammal Proteins from 63 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/ElrLbxJKxyJKpm48rfL1ePUBzyNjqdpvWq6x9Zus35Qk4A?e=LADwjL)
+* original protein alignments and trees from UCSC 100-way alignments
+* used in original RERconverge publications in marine, subterranean, and lifespan studies
 
+[Mammal Proteins from 120 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/Eo-z6ldVtxZFi_38q7o1AIQBb-JwPA3Z_cNIxjD31yyr3A?e=WiGjru)
+* From Hiller GigaScience publication 120 whole-genome alignments
 
+[Mammal Proteins from 241 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/Eo-z6ldVtxZFi_38q7o1AIQBb-JwPA3Z_cNIxjD31yyr3A?e=WiGjru)
+* From Zoonomia initial release
+* We made these by fishing out protein-coding exons based on human coordinates and enforcing human reading frame
+* They are NOT the protein-coding alignments provided by Zoonomia
 
+[Mammal Proteins from 470 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/EopsI82MwnFPpLY6tER3IPQBAVjI7A79lRC9K-Aah6h5vg?e=zNxdPD)
+* We made these by fishing out protein-coding exons based on human coordinates and enforcing human reading frame
+* They are NOT the protein-coding alignments provided by Zoonomia
 
 ***
 ## ____Conserved Non-coding Elements____
