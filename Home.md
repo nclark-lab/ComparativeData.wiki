@@ -11,7 +11,7 @@
 * We made these by fishing out protein-coding exons based on human coordinates and enforcing human reading frame
 * They are not the protein-coding alignments provided by the Hiller lab
 
-[Mammal Proteins from 241 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/Eo-z6ldVtxZFi_38q7o1AIQBb-JwPA3Z_cNIxjD31yyr3A?e=WiGjru)
+[Mammal Proteins from 241 species](https://pitt-my.sharepoint.com/:f:/g/personal/nclark_pitt_edu/ElI6Fc6VWOFApoAw686g0IYB9qqKhVU4WUhrOUbrjJ3fpw?e=ZAmnxt)
 * From Zoonomia initial release
 * We made these by fishing out protein-coding exons based on human coordinates and enforcing human reading frame
 * They are NOT the protein-coding alignments provided by Zoonomia
